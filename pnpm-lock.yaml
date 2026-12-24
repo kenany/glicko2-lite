@@ -15,8 +15,8 @@ importers:
         specifier: 1.4.6
         version: 1.4.6(semantic-release@26.0.3(supports-color@7.2.0))
       '@kenan/biome-config':
-        specifier: 1.0.6
-        version: 1.0.6(@biomejs/biome@2.6.11)
+        specifier: 1.8.0
+        version: 1.8.0(@biomejs/biome@2.6.11)
       beautify-benchmark:
         specifier: 0.2.4
         version: 0.2.4
@@ -167,10 +167,10 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@kenan/biome-config@1.0.6':
-    resolution: {integrity: sha512-cTfVydG24brCCwwP2bv6C8CzoEnGBZjdOVXKCTd4yNbXc978DX52NEuywjuLO9jFjwvVovC1LCnnXdkAkQjAdw==}
+  '@kenan/biome-config@1.8.0':
+    resolution: {integrity: sha512-OzqqEaHSWZgPZ+K637xQ1y6dJ3/Q/xql+IDe3zG0JfPgfXAwZHTOOPioRaQNIV3L4h9EDMbueHYHgXkzEtSlMw==}
     peerDependencies:
-      '@biomejs/biome': ^2.3.0
+      '@biomejs/biome': ^2.6.11
 
   '@octokit/auth-token@6.0.0':
     resolution: {integrity: sha512-P4YJBPdPSpWTQ1NU4XYdvHvXJJDxM6YwpS0FZHRgP7YFkdVxsWcpWGy/NVqlAA7PcPCnMacXlRm1y2PFZRWL/w==}
@@ -2508,7 +2508,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.3
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@kenan/biome-config@1.0.6(@biomejs/biome@2.6.11)':
+  '@kenan/biome-config@1.8.0(@biomejs/biome@2.6.11)':
     dependencies:
       '@biomejs/biome': 2.6.11
 

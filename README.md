@@ -16,7 +16,7 @@ Let's look at some benchmarks. First, the simplest case: create two players,
 play a match between them, and calculate the new rating, deviation, and
 volatility of both players:
 
-``` bash
+```bash
 $ node bench/single.js
 
 Starting...
@@ -31,7 +31,7 @@ Now something larger: let's create 1,000 players, and have the first player play
 a match against each of the other 999 players. After each individual match,
 calculate the new ratings of the first player and their opponent:
 
-``` bash
+```bash
 $ node bench/many.js
 
 Starting...
@@ -47,7 +47,7 @@ after each match instead of in bulk after a series, or rating period, of
 matches. Let's try the same benchmark but only calculating the new ratings at
 the end of all of the matches:
 
-``` bash
+```bash
 $ node bench/batch.js
 
 Starting...
@@ -58,19 +58,18 @@ Starting...
   glicko2.ts   x    105 ops/sec ±0.72% (77 runs sampled)
 ```
 
-
    [1]: https://github.com/mmai/glicko2js
 
 ## Example
 
-``` javascript
+```javascript
 import { glicko2 } from 'glicko2-lite';
 
 // player A: 1500 rating, 350 rating deviation, and 0.06 volatility
 // player B: 2000 rating, 70 rating deviation
 // A loses to B
 // new rating, rating deviation, and volatility:
-glicko2(1500, 350, 0.06, [[2000, 70, 0]])
+glicko2(1500, 350, 0.06, [[2000, 70, 0]]);
 // => {
 // =>   rating: 1467.5878493169462,
 // =>   rd: 318.6617548537152,
@@ -80,20 +79,20 @@ glicko2(1500, 350, 0.06, [[2000, 70, 0]])
 
 ## Installation
 
-``` bash
+```bash
 $ npm install glicko2-lite
 ```
 
 ## API
 
-``` javascript
+```javascript
 import { glicko2 } from 'glicko2-lite';
 ```
 
 ### `glicko2(rating, rd, vol, matches, [options])`
 
-  - `rating` (_Number_)
-  - `rd` (_Number_)
-  - `vol` (_Number_)
-  - `matches` (_Array_)
-  - `options` (_Object_)
+- `rating` (_Number_)
+- `rd` (_Number_)
+- `vol` (_Number_)
+- `matches` (_Array_)
+- `options` (_Object_)
