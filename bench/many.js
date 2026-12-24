@@ -1,3 +1,4 @@
+'use strict';
 const Benchmark = require('benchmark');
 const benchmarks = require('beautify-benchmark');
 const glicko2 = require('glicko2');
