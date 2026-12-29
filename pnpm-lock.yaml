@@ -39,8 +39,8 @@ importers:
         specifier: 26.0.3
         version: 26.0.3(supports-color@7.2.0)
       tsdown:
-        specifier: 0.23.12
-        version: 0.23.12(publint@0.3.25)(typescript@7.0.2)
+        specifier: 0.23.13
+        version: 0.23.13(publint@0.3.25)(typescript@7.0.2)
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -2130,14 +2130,14 @@ packages:
     resolution: {integrity: sha512-c1PTsA3tYrIsLGkJkzHF+w9F2EyxfXGo4UyJc4pFL++FMjnq0HJS69T3M7d//gKrFKwy429bouPescbjecU+Zw==}
     engines: {node: '>=8'}
 
-  tsdown@0.23.12:
-    resolution: {integrity: sha512-WTzOcIIaQJtrJEgclNUz9pIzBrUZOtb5qjX+0cK+WibMETdwd5GybihvTJkWpqRwtRYB1E6vBs8jCCowKCMCIQ==}
+  tsdown@0.23.13:
+    resolution: {integrity: sha512-7xwZtXbEtvHYRJw72asmg1y3Z4Yv+4g6j6ASt4lfudkyHYOBAXno7AgXxVZZtDV1VP2AesKEKpBsi3UE3rUgrg==}
     engines: {node: ^22.18.0 || ^24.11.0 || >=26.0.0}
     hasBin: true
     peerDependencies:
       '@arethetypeswrong/core': ^0.18.1
-      '@tsdown/css': 0.23.12
-      '@tsdown/exe': 0.23.12
+      '@tsdown/css': 0.23.13
+      '@tsdown/exe': 0.23.13
       '@vitejs/devtools': '*'
       publint: ^0.3.8
       tsx: '*'
@@ -4294,7 +4294,7 @@ snapshots:
 
   trim-newlines@3.0.1: {}
 
-  tsdown@0.23.12(publint@0.3.25)(typescript@7.0.2):
+  tsdown@0.23.13(publint@0.3.25)(typescript@7.0.2):
     dependencies:
       cac: 7.1.1
       defu: 6.1.7
